@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Tests du TP 2</title>
+<link rel="stylesheet" href="../lib/styles.css">
+</head>
+<body>
+<!-- Zone de travail des tests (ne pas modifier) -->
+<main class="layout">
+  <section>
+    <input id="search" type="search">
+    <ul id="product-list" class="product-list"></ul>
+  </section>
+  <form id="product-form" class="panel" novalidate>
+    <label>Nom <input name="name"></label>
+    <p class="error" data-error-for="name"></p>
+    <label>Catégorie
+      <select name="category">
+        <option value="informatique">Informatique</option>
+        <option value="mobilier">Mobilier</option>
+        <option value="deco">Déco</option>
+      </select>
+    </label>
+    <label>Prix (€) <input name="price"></label>
+    <p class="error" data-error-for="price"></p>
+    <label>Stock <input name="stock" type="number" value="0"></label>
+    <button type="submit">Ajouter le produit</button>
+  </form>
+</main>
+<template id="product-template">
+  <li class="product-card">
+    <h3 class="product-name"></h3>
+    <p class="product-category"></p>
+    <p class="product-price"></p>
+    <p class="product-stock"></p>
+    <button type="button" class="add-to-cart">Ajouter au panier</button>
+  </li>
+</template>
+<script type="module" src="./tp2.test.js"></script>
+</body>
+</html>
